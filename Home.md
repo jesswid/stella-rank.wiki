@@ -1,0 +1,35 @@
+#Welcome to the stella-rank wiki!
+some text
+---
+some text
+
+some more text
+
+___
+
+###Index:
+
+* [Stella](#stella)
+* [[Dog|dog]]
+* Help
+* Fun
+
+***
+
+##Stella<a name="stella"></a>
+
+some text
+
+##Dog<a name="dog"></a>
+
+some more text about stuff
+
+##Help<a name="help"></a>
+
+Some text about stuff that is helpful for things or people I guess
+
+##Fun<a name="fun"></a>
+
+Some stuff that is fun, probably for dogs or maybe for humans too  
+Maybe something ab coffee
+
