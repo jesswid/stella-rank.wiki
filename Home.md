@@ -14,6 +14,8 @@ some more text
 
 some text
 
+> Stella likes to do a lot of things all the time
+
 ##Dog<a name="dog"></a>
 
 some more text about stuff
@@ -26,4 +28,16 @@ Some text about stuff that is helpful for things or people I guess
 
 Some stuff that is fun, probably for dogs or maybe for humans too  
 Maybe something ab coffee
+
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
+
+```ruby
+require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
+```
 
