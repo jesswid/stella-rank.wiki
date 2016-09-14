@@ -1,20 +1,14 @@
 #Welcome to the stella-rank wiki!
-some text
----
-some text
-
-some more text
-
-___
+some text  
+some text  
+some more text  
 
 ###Index:
 
 * [Stella](#stella)
-* [[Dog|dog]]
-* Help
-* Fun
-
-***
+* [Dog](#dog)
+* [Help](#help)
+* [Fun](#fun)
 
 ##Stella<a name="stella"></a>
 
